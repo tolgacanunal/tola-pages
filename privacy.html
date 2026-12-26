@@ -103,67 +103,43 @@
     </div>
 
     <h1>Privacy Policy</h1>
-    <p class="meta">Application: <strong>Tola</strong> (<code>com.tolskystudio.tola</code>) &middot; Platforms: <strong>iOS &amp; Android</strong> &middot; Developer: <strong>Tolsky Studio</strong> &middot; Effective: December 26, 2026</p>
+    <p class="meta">Application: <strong>Tola</strong> &middot; Developer: <strong>Tolsky Studio</strong> &middot; Effective: December 26, 2026</p>
 
     <div class="pill">Zero data collected &middot; 100% on-device</div>
 
     <p>
-      Tola is an offline-first optical wake alarm designed by Tolsky Studio for iOS and Android. We do not collect, store,
-      sell, or transmit any personal data, analytics, crash logs, advertising identifiers, or camera imagery.
+      Tola is an offline alarm app by Tolsky Studio. We do not collect, store, sell, or share any personal
+      information, analytics, advertising identifiers, or usage data.
     </p>
 
-    <h2>1. Camera &amp; Barcode Scanning</h2>
+    <h2>Camera</h2>
     <p>
-      Tola requests Camera access solely to detect product barcodes and printed QR codes when enrolling a barcode or
-      dismissing a barcode-locked alarm.
-    </p>
-    <ul>
-      <li>All barcode and QR recognition runs <strong>100% locally on your device</strong> (via Apple AVFoundation on iOS and Google ML Kit's bundled on-device barcode decoder on Android).</li>
-      <li>No camera preview is recorded, no photos or video frames are saved to storage, and no camera data ever leaves your device.</li>
-      <li>Only the decoded barcode string (for example, a product EAN/UPC number or a generated <code>TOLA://WAKE/...</code> code) and the label you assign are stored locally on your device.</li>
-      <li>Camera access is completely optional; Tola can be used in Touch-hold mode without granting camera permission.</li>
-    </ul>
-
-    <h2>2. Local Storage</h2>
-    <p>
-      Your alarms, saved barcode strings, and typeface preference are stored locally in an internal binary
-      file (<code>tola.bin</code>) on your device so alarms continue to work reliably across restarts.
-      Deleting the app removes this local data.
+      Camera access is used solely to scan barcodes and QR codes when registering a code or dismissing an alarm.
+      All scanning happens on your device — no photos or video are recorded, saved, or sent anywhere.
+      Camera access is optional; Touch mode works without it.
     </p>
 
-    <h2>3. Printable QR Exports &amp; Photos</h2>
+    <h2>Photos &amp; Custom Sounds</h2>
     <p>
-      When you tap <em>Save PNG</em> or <em>Print / Share</em>, Tola generates a 300 DPI QR code image
-      locally on your device and saves it to your Photos library (using add-only permission on iOS or
-      <code>Pictures/Tola</code> on Android) or passes it to the system share/print sheet you choose.
-      Tola never reads or browses your existing photos.
+      When you export a printable QR code, Tola saves that image to your library or opens your device's share
+      sheet without accessing your existing photos. Any custom alarm sound you choose stays strictly on your device.
     </p>
 
-    <h2>4. Typefaces</h2>
+    <h2>Your Data &amp; Permissions</h2>
     <p>
-      On iOS, all typefaces (Chakra Petch, Tourney, and Azeret Mono) are bundled directly inside the app and
-      never make network requests. On Android, Tola uses the built-in Downloadable Fonts framework through
-      Google Play Services (<code>com.google.android.gms.fonts</code>) under Google's standard system privacy
-      terms; Tola itself sends no user data.
+      Alarms, saved barcode codes, and preferences are stored only on your device and are removed if you
+      uninstall the app. Notification and alarm permissions are used strictly to ring your alarms reliably.
     </p>
 
-    <h2>5. Alarm &amp; Notification Permissions</h2>
+    <h2>Children's Privacy</h2>
     <p>
-      Tola requests notification, background audio, and exact alarm permissions strictly to deliver alarms
-      reliably, play alarm audio, ring Time Sensitive alerts on iOS or full-screen wake alarms on Android,
-      and reschedule alarms after device restarts.
+      Tola does not collect personal information from anyone, including children.
     </p>
 
-    <h2>6. Children's Privacy</h2>
+    <h2>Updates &amp; Contact</h2>
     <p>
-      Because Tola does not collect any personal information from anyone, it does not knowingly collect
-      personal information from children under 13 (or the applicable age of digital consent in your region).
-    </p>
-
-    <h2>7. Changes &amp; Contact</h2>
-    <p>
-      If this policy is ever updated, the revised version will be published at this URL with a new
-      effective date. For help or questions, visit the <a href="./">Tola Support page</a> or submit an issue at
+      Any updates to this policy will be posted at this page. For questions or support, visit the
+      <a href="./">Tola Support page</a> or open an issue at
       <a href="https://github.com/tolgacanunal/tola-pages/issues">github.com/tolgacanunal/tola-pages</a>.
     </p>
   </main>
